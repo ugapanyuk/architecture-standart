@@ -1,0 +1,252 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:142.0) Gecko/20100101 Firefox/142.0" version="28.2.0">
+  <diagram name="Страница — 1" id="QXUMfuN2y8I5WArmgHqM">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="KivUh5x46FBXOO0QDsA7-1" value="&lt;b&gt;Легенда&lt;/b&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="1140" y="1060" width="100" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="KivUh5x46FBXOO0QDsA7-2" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="1140" y="1100" width="30" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="KivUh5x46FBXOO0QDsA7-3" value="Система банка (внутренняя разработка)" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="1180" y="1100" width="230" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="KivUh5x46FBXOO0QDsA7-4" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1">
+          <mxGeometry x="1140" y="1140" width="30" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="KivUh5x46FBXOO0QDsA7-5" value="Система подрядчика (развернута в банке)" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="1180" y="1140" width="230" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="KivUh5x46FBXOO0QDsA7-6" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1">
+          <mxGeometry x="1140" y="1180" width="30" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="KivUh5x46FBXOO0QDsA7-7" value="Внешняя система / Партнер" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="1180" y="1180" width="230" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="KivUh5x46FBXOO0QDsA7-8" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1140" y="1245" as="sourcePoint" />
+            <mxPoint x="1170" y="1245" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KivUh5x46FBXOO0QDsA7-9" value="Автоматическая интеграция (API, БД и т.д.)" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="1180" y="1230" width="230" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="KivUh5x46FBXOO0QDsA7-10" value="" style="endArrow=classic;html=1;rounded=0;dashed=1;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1140" y="1285" as="targetPoint" />
+            <mxPoint x="1170" y="1285" as="sourcePoint" />
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KivUh5x46FBXOO0QDsA7-11" value="Ручной процесс (почта, файлы, звонки)" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="1180" y="1270" width="230" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="KivUh5x46FBXOO0QDsA7-12" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;&lt;b&gt;Схема интеграции IT-ландшафта банка «Стандарт» (текущее состояние)&lt;/b&gt;&lt;/font&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="520" y="60" width="680" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="KivUh5x46FBXOO0QDsA7-13" value="&lt;b&gt;Клиент&lt;/b&gt;" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" vertex="1" parent="1">
+          <mxGeometry x="120" y="550" width="50" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="KivUh5x46FBXOO0QDsA7-14" value="&lt;b&gt;Сайт&lt;/b&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;PHP, React.js&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;align=center;" vertex="1" parent="1">
+          <mxGeometry x="380" y="320" width="160" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="KivUh5x46FBXOO0QDsA7-15" value="&lt;b&gt;Интернет-банк&lt;/b&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;ASP.NET MVC, MS SQL&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;align=center;" vertex="1" parent="1">
+          <mxGeometry x="380" y="460" width="160" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="KivUh5x46FBXOO0QDsA7-16" value="&lt;b&gt;Система Кол-центра&lt;/b&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;Java Spring Boot, React.js, PostgreSQL&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;align=center;" vertex="1" parent="1">
+          <mxGeometry x="380" y="660" width="160" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="KivUh5x46FBXOO0QDsA7-17" value="&lt;b&gt;Операторы&lt;/b&gt;&lt;div&gt;&lt;b&gt;Кол-центра&lt;/b&gt;&lt;/div&gt;" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" vertex="1" parent="1">
+          <mxGeometry x="120" y="780" width="50" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="KivUh5x46FBXOO0QDsA7-18" value="&lt;b&gt;Сотрудники&lt;/b&gt;&lt;div&gt;&lt;b&gt;Фронт-офиса&lt;/b&gt;&lt;/div&gt;" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" vertex="1" parent="1">
+          <mxGeometry x="1320" y="120" width="50" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="KivUh5x46FBXOO0QDsA7-19" value="&lt;b&gt;Сотрудники&lt;br&gt;Бэк-офиса&lt;br&gt;(Депозиты)&lt;/b&gt;" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" vertex="1" parent="1">
+          <mxGeometry x="1460" y="500" width="50" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="KivUh5x46FBXOO0QDsA7-20" value="&lt;b&gt;Сотрудники&lt;br&gt;Бэк-офиса&lt;br&gt;(Кредиты)&lt;/b&gt;" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" vertex="1" parent="1">
+          <mxGeometry x="1340" y="870" width="50" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="KivUh5x46FBXOO0QDsA7-21" value="&lt;b&gt;Автоматизированная Банковская Система (АБС)&lt;/b&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;Delphi, Oracle PL/SQL&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;align=center;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="720" y="450" width="260" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="KivUh5x46FBXOO0QDsA7-22" value="Просмотр информации" style="endArrow=classic;html=1;rounded=0;dashed=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="KivUh5x46FBXOO0QDsA7-13" target="KivUh5x46FBXOO0QDsA7-14">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="250" y="450" as="sourcePoint" />
+            <mxPoint x="300" y="400" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="280" y="360" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KivUh5x46FBXOO0QDsA7-23" value="Платежи, открытие счетов" style="endArrow=classic;html=1;rounded=0;dashed=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="KivUh5x46FBXOO0QDsA7-13" target="KivUh5x46FBXOO0QDsA7-15">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="250" y="510" as="sourcePoint" />
+            <mxPoint x="300" y="460" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="280" y="500" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KivUh5x46FBXOO0QDsA7-24" value="Звонок для консультации" style="endArrow=classic;html=1;rounded=0;dashed=1;entryX=0.01;entryY=0.33;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="KivUh5x46FBXOO0QDsA7-13" target="KivUh5x46FBXOO0QDsA7-16">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="250" y="650" as="sourcePoint" />
+            <mxPoint x="300" y="600" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="280" y="690" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KivUh5x46FBXOO0QDsA7-25" value="Работа с системой" style="endArrow=classic;html=1;rounded=0;dashed=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="KivUh5x46FBXOO0QDsA7-17" target="KivUh5x46FBXOO0QDsA7-16">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="260" y="800" as="sourcePoint" />
+            <mxPoint x="310" y="750" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="280" y="705" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KivUh5x46FBXOO0QDsA7-26" value="&lt;b&gt;Прямой доступ к БД&lt;/b&gt;" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="KivUh5x46FBXOO0QDsA7-15" target="KivUh5x46FBXOO0QDsA7-21">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="590" y="550" as="sourcePoint" />
+            <mxPoint x="640" y="500" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KivUh5x46FBXOO0QDsA7-27" value="Передача обращений" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.75;entryDx=0;entryDy=0;" edge="1" parent="1" source="KivUh5x46FBXOO0QDsA7-16" target="KivUh5x46FBXOO0QDsA7-21">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="550" y="510" as="sourcePoint" />
+            <mxPoint x="730" y="510" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="630" y="705" />
+              <mxPoint x="630" y="532" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KivUh5x46FBXOO0QDsA7-28" value="&lt;b&gt;СМС-шлюз&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;align=center;" vertex="1" parent="1">
+          <mxGeometry x="770" y="180" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="KivUh5x46FBXOO0QDsA7-29" value="&lt;b&gt;Телеком-оператор&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;align=center;" vertex="1" parent="1">
+          <mxGeometry x="400" y="180" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="KivUh5x46FBXOO0QDsA7-30" value="Отправка СМС" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="KivUh5x46FBXOO0QDsA7-21" target="KivUh5x46FBXOO0QDsA7-28">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="860" y="390" as="sourcePoint" />
+            <mxPoint x="910" y="340" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="850" y="350" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KivUh5x46FBXOO0QDsA7-31" value="Отправка СМС" style="endArrow=classic;html=1;rounded=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="KivUh5x46FBXOO0QDsA7-28" target="KivUh5x46FBXOO0QDsA7-29">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="670" y="220" as="sourcePoint" />
+            <mxPoint x="620" y="220" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KivUh5x46FBXOO0QDsA7-32" value="СМС-оповещение" style="endArrow=classic;html=1;rounded=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="1" source="KivUh5x46FBXOO0QDsA7-29" target="KivUh5x46FBXOO0QDsA7-13">
+          <mxGeometry x="-0.5456" y="-30" width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="340" y="220" as="sourcePoint" />
+            <mxPoint x="180" y="560" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="90" y="210" />
+              <mxPoint x="90" y="570" />
+            </Array>
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KivUh5x46FBXOO0QDsA7-33" value="Работа с АБС (Desktop-клиент)" style="endArrow=classic;html=1;rounded=0;dashed=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.25;entryDx=0;entryDy=0;" edge="1" parent="1" source="KivUh5x46FBXOO0QDsA7-18" target="KivUh5x46FBXOO0QDsA7-21">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1090" y="370" as="sourcePoint" />
+            <mxPoint x="990" y="488" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="1080" y="360" />
+              <mxPoint x="1080" y="478" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KivUh5x46FBXOO0QDsA7-34" value="Работа с АБС (Desktop-клиент)" style="endArrow=classic;html=1;rounded=0;dashed=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="KivUh5x46FBXOO0QDsA7-19" target="KivUh5x46FBXOO0QDsA7-21">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1180" y="495" as="sourcePoint" />
+            <mxPoint x="990" y="505" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KivUh5x46FBXOO0QDsA7-35" value="Работа с АБС (Desktop-клиент)" style="endArrow=classic;html=1;rounded=0;dashed=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;" edge="1" parent="1" source="KivUh5x46FBXOO0QDsA7-20" target="KivUh5x46FBXOO0QDsA7-21">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1180" y="610" as="sourcePoint" />
+            <mxPoint x="990" y="533" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="1080" y="820" />
+              <mxPoint x="1080" y="533" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KivUh5x46FBXOO0QDsA7-36" value="Запрос ставки по почте" style="endArrow=classic;html=1;rounded=0;dashed=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="KivUh5x46FBXOO0QDsA7-18" target="KivUh5x46FBXOO0QDsA7-19">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1225" y="470" as="sourcePoint" />
+            <mxPoint x="1225" y="520" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KivUh5x46FBXOO0QDsA7-37" value="Ответ со ставкой по почте" style="endArrow=classic;html=1;rounded=0;dashed=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="KivUh5x46FBXOO0QDsA7-19" target="KivUh5x46FBXOO0QDsA7-18">
+          <mxGeometry x="0.1644" y="-1" width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1185" y="540" as="sourcePoint" />
+            <mxPoint x="1185" y="420" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="1560" y="400" />
+              <mxPoint x="1520" y="310" />
+            </Array>
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KivUh5x46FBXOO0QDsA7-38" value="&lt;b&gt;Excel-файл&lt;/b&gt;&lt;div&gt;со ставками&lt;/div&gt;" style="shape=document;whiteSpace=wrap;html=1;boundedLbl=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="1500" y="955" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="KivUh5x46FBXOO0QDsA7-39" value="Передача файла по почте (ежедневно)" style="endArrow=classic;html=1;rounded=0;dashed=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;" edge="1" parent="1" source="KivUh5x46FBXOO0QDsA7-20">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1250" y="830" as="sourcePoint" />
+            <mxPoint x="1460" y="550" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="1320" y="820" />
+              <mxPoint x="1320" y="720" />
+              <mxPoint x="1320" y="600" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KivUh5x46FBXOO0QDsA7-40" value="Запрос кредитного риска по почте" style="endArrow=classic;html=1;rounded=0;dashed=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="KivUh5x46FBXOO0QDsA7-19" target="KivUh5x46FBXOO0QDsA7-20">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1225" y="710" as="sourcePoint" />
+            <mxPoint x="1225" y="760" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KivUh5x46FBXOO0QDsA7-41" value="Ответ с данными по почте" style="endArrow=classic;html=1;rounded=0;dashed=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" edge="1" parent="1" source="KivUh5x46FBXOO0QDsA7-20">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1185" y="760" as="sourcePoint" />
+            <mxPoint x="1520" y="550" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="1590" y="790" />
+              <mxPoint x="1590" y="740" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KivUh5x46FBXOO0QDsA7-42" value="&lt;b&gt;Система Партнёрского Кол-центра&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;align=center;" vertex="1" parent="1">
+          <mxGeometry x="380" y="880" width="160" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="KivUh5x46FBXOO0QDsA7-43" value="&lt;b&gt;Операторы&lt;/b&gt;&lt;div&gt;&lt;b&gt;Партнёрского КЦ&lt;/b&gt;&lt;/div&gt;" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" vertex="1" parent="1">
+          <mxGeometry x="120" y="990" width="50" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="KivUh5x46FBXOO0QDsA7-44" value="Работа по скриптам" style="endArrow=classic;html=1;rounded=0;dashed=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="KivUh5x46FBXOO0QDsA7-43" target="KivUh5x46FBXOO0QDsA7-42">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="280" y="930" as="sourcePoint" />
+            <mxPoint x="390" y="930" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="280" y="920" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

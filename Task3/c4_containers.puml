@@ -1,0 +1,59 @@
+@startuml C4_Elements
+!include <C4/C4_Container>
+
+title Диаграмма контейнеров
+
+'Внешние участники и системы
+Person(client, "Клиент", "Пользователь сайта или интернет-банка")
+System_Ext(abs, "АБС", "Автоматизированная Банковская Система")
+System_Ext(call_center_system, "Система кол-центра", "Получает заявки с сайта")
+System_Ext(sms_gateway, "СМС-шлюз", "Внешний сервис для отправки СМС")
+
+'Граница основной системы
+System_Boundary(c1, "Онлайн-система открытия депозитов") {
+    
+    'Фронтенд-приложения
+    Container(website, "Сайт", "PHP, React.js", "Публичный сайт банка для новых клиентов")
+    Container(ib_frontend, "Интернет-банк", "ASP.NET MVC", "Клиентская часть для существующих клиентов")
+
+    'Бэкенд-сервисы (Middleware)
+    Container(api_gateway, "API Gateway", "Java, Spring Cloud Gateway", "Единая точка входа для фронтенд-приложений")
+    Container(rates_service, "Сервис ставок", "Java, Spring Boot", "Предоставляет актуальные ставки по депозитам")
+    Container(application_service, "Сервис заявок", "Java, Spring Boot", "Принимает, валидирует и инициирует обработку заявок")
+    Container(notification_service, "Сервис уведомлений", "Java, Spring Boot", "Отправляет СМС-уведомления и коды подтверждения")
+    Container(abs_adapter, "Адаптер АБС", "Java", "Асинхронно передает данные в АБС и получает статусы")
+
+    'Хранилища данных
+    ContainerDb(rates_cache, "Кэш ставок", "Redis", "Хранит кэшированные ставки для быстрого доступа")
+    ContainerDb(message_broker, "Очередь сообщений", "Apache Kafka", "Брокер сообщений для асинхронного взаимодействия")
+    ContainerDb(app_db, "БД Заявок", "MS SQL Server", "Хранит информацию о поданных онлайн-заявках")
+
+}
+
+'Связи
+
+Rel(client, website, "Подает заявку (UC1)", "HTTPS")
+Rel(client, ib_frontend, "Запрашивает ставки, подает заявку (UC2)", "HTTPS")
+
+Rel(website, api_gateway, "Отправляет заявку", "HTTPS/JSON")
+Rel(ib_frontend, api_gateway, "Запрос ставок / Отправка заявки", "HTTPS/JSON")
+
+Rel(api_gateway, rates_service, "Запрашивает ставки", "REST")
+Rel(api_gateway, application_service, "Создает заявку", "REST")
+Rel(api_gateway, call_center_system, "Передает заявку с сайта", "REST/API")
+
+Rel(rates_service, rates_cache, "Читает/Пишет", "TCP")
+Rel_Back(rates_service, abs, "Периодически забирает ставки", "JDBC")
+
+Rel(application_service, app_db, "Сохраняет заявку", "JDBC")
+Rel(application_service, message_broker, "Публикует 'ЗаявкаСоздана'")
+
+Rel(message_broker, abs_adapter, "Читает 'ЗаявкаСоздана'")
+Rel(abs_adapter, abs, "Сохраняет заявку в АБС", "JDBC")
+Rel_Back(abs, message_broker, "Публикует 'ЗаявкаПодтверждена'") 
+
+Rel(message_broker, notification_service, "Читает 'ЗаявкаПодтверждена'")
+Rel(notification_service, sms_gateway, "Отправляет СМС", "HTTPS/API")
+Rel(sms_gateway, client, "Доставляет СМС")
+
+@enduml

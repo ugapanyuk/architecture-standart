@@ -1,0 +1,28 @@
+@startuml C4_Elements
+!include <C4/C4_Container>
+
+title Диаграмма контейнеров
+
+System_Ext(abs, "АБС", "Источник исходных данных о ставках")
+System_Ext(call_center_system, "Система Кол-центра (внутр.)", "Потребитель ставок в реальном времени")
+System_Ext(partner_cc_system, "Система Партнерского КЦ", "Потребитель ставок через файлы")
+Boundary(it_infra, "IT-инфраструктура") {
+    Container(sftp_server, "SFTP-сервер", "File Storage", "Сервер для безопасного обмена файлами с партнером")
+}
+
+
+System_Boundary(c1, "Онлайн-платформа") {
+    Container(rates_service, "Сервис Ставок", "Java, Spring Boot", "Отвечает за сбор, кэширование и дистрибуцию ставок")
+    ContainerDb(rates_cache, "Кэш ставок", "Redis", "Кэш для быстрого доступа к ставкам")
+
+    Rel(rates_service, rates_cache, "Читает/пишет")
+    Rel_Back(rates_service, abs, "Периодически забирает ставки из АБС", "JDBC")
+}
+
+' Потоки данных
+Rel(rates_service, call_center_system, "Предоставляет ставки по запросу", "REST API (HTTPS)")
+Rel(rates_service, sftp_server, "Ежедневно выгружает файл со ставками", "SFTP")
+Rel(partner_cc_system, sftp_server, "Ежедневно забирает файл со ставками", "SFTP")
+
+@enduml
+
