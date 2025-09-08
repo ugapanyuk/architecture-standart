@@ -1,0 +1,19 @@
+@startuml C4_Elements
+!include <C4/C4_Container>
+
+title Диаграмма контекста 
+
+System(online_platform, "Онлайн-платформа", "Центральный компонент, предоставляющий данные о ставках")
+System_Ext(abs, "АБС", "Источник исходных данных о ставках")
+
+System_Ext(call_center_system, "Система кол-центра (внутр.)", "Потребитель ставок в реальном времени")
+System_Ext(partner_cc_system, "Система партнерского КЦ", "Потребитель ставок через файлы")
+
+Rel_Back(online_platform, abs, "Получает ставки")
+Rel(online_platform, call_center_system, "Предоставляет ставки", "Real-time API (HTTPS)")
+Rel(online_platform, partner_cc_system, "Предоставляет ставки", "Ежедневный файл (SFTP)")
+
+@enduml
+
+
+
